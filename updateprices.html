@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./css/login.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admin|Glamour</title>
+</head>
+<body>
+<div class="container">
+<header class="navbar"> 
+       <img alt="logo" src="./pic/Copilot_20260427_173942.png" class="lightlogo"> 
+       <img src="./pic/dark logo.png" class="darklogo">
+       <button id="darkmode" >
+       <img src="./pic/dark_mode_27dp_000000_FILL1_wght400_GRAD0_opsz24.svg">
+       <img src="./pic/light_mode_24dp_000000_FILL1_wght400_GRAD0_opsz24.svg">
+    </button>
+    <nav>
+    <a href="index.html">Home</a>    
+    <a href="fashion.html"> fashion</a>    
+    <a href="SkinCare.html">Skin care</a>    
+    <a href="makeup.html">makeup</a>    
+    <a href="haircare.html">hair care</a>    
+    <a href="mycart.html">my cart</a>
+    <a href="myaccount.html">my account</a>    
+    </nav>
+    </header>
+</div>
+<div class="form">
+<form>
+ <label>Name product</label>
+            <input type="text"id="productName"placeholder="Enter the product" >
+            <br>
+            <label>new price</label>
+            <input type="text"id="newPrice"placeholder="new price">
+           <button type="button" onclick="save()">save change</button>
+            <p id="error"></p>
+</form>
+</div>
+<footer>
+        <div class="fo">
+        <h2>About us</h2>
+            <a href="" class="fo-link">Contact us</a> 
+            <a href="" class="fo-link">History</a>
+            <a href="" class="fo-link">Safety</a>
+        </div>
+        <div class="fo">
+        <h2>Categories</h2>
+            <a href="" class="fo-link">fashion</a>
+            <a href="" class="fo-link">skincare</a>
+            <a href="" class="fo-link">makeup</a>
+            <a href="" class="fo-link">haircare</a>
+        </div>
+        <div class="fo"> 
+        <h2>Services</h2>
+        <a href="" class="fo-link">return</a>
+        <a href="" class="fo-link">exchange</a>
+        <a href="" class="fo-link">store pickup</a>
+        <a href="" class="fo-link">shipping</a>
+        </div>
+    </footer>
+    <script src="./js/darkmode.js"></script>
+    <script src="./js/updateprices.js"></script>
+</body>
+</html>

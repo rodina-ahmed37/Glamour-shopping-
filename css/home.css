@@ -1,0 +1,241 @@
+.container {
+  margin-right: auto;
+  margin-left: auto;
+} 
+@font-face {
+  font-family: "my font";
+  src: url(./Playball/Playball-Regular.ttf) format('truetype');
+}
+  body {
+    background-color: #ffe2e1;
+    margin: 0;
+    padding: 0;
+  }
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background:#ffeceb;
+    border-radius: 45px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;  
+    font-weight: bold;
+    transition: 0.7s ease;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition:0.4s ;
+}
+nav a.active ,
+nav a:hover {
+    background:#7a4645 ;   
+    color: white;          
+}
+
+h1{
+  font-family: 'my font';
+  font-size: 36px;
+  text-align: center;
+  margin: 20px 0;
+  color:#664228;
+}
+
+.darkmode h3{
+  color: aliceblue;
+}
+.darkmode h1,
+.darkmode p{
+color: #efa3cc;
+}
+h3{
+  font-size: 18px;
+  text-align: center;
+  margin: 10px 0;
+  color:#664228;
+}
+p{
+  font-size: 30px;
+  font-weight: bold;
+  padding-left: 22px;
+  color:#664228;
+}
+.button{
+ display: flex;
+ justify-content: center;
+}
+button{
+padding:15px;  
+margin: 5px; 
+border-radius: 25px;
+border: none;
+background-color:#7a4645 ;
+cursor: pointer;
+color: white;
+font-weight: bold;
+}
+button:hover{
+  transform: translateY(-6px);
+  transition: 0.4s ease;
+}
+.darkmode button{
+  background-color: #efa3cc;
+  color: #000;
+
+}
+
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.category a{
+    text-decoration: none;
+}
+.category {
+    background: #ffa4a491;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: -45px;
+
+}
+.darkmode .category{
+  background-color: #efa3cc;
+}
+
+.category h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #664228;
+}
+.darkmode h2{
+  color: #000;
+
+}
+.clothesimage{
+    width: 250px;
+    height: 250px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+    }
+.haircareimage{
+      width: 250px;
+  height: 250px;
+  border-radius: 8px;
+    display: block;
+  margin: 0 auto;
+}
+.makeupimage{
+         width: 250px;
+  height: 250px;
+  border-radius: 8px; 
+  display: block;
+  margin: 0 auto;
+}
+.skincareimage{
+     width: 250px;
+  height: 250px;
+  border-radius: 8px; 
+  display: block;
+  margin: 0 auto;
+}
+.product {
+    background:#ffeceb;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+    color: #664228;
+}
+
+.product:hover {
+    background: #ffa4a467;
+    transform: scale(1.05);
+}
+#darkmode img:last-child{
+    display: none;
+}
+body.darkmode #darkmode img:first-child{
+display: none;
+}
+.darkmode #darkmode img:last-child{
+display: block;
+}
+#darkmode img{
+    filter: brightness(0);
+}
+#darkmode{
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button #darkmode{
+  border: black;
+}
+
+body.darkmode{
+   background-color: rgb(34, 34, 34);;
+  }
+ body.darkmode .navbar{
+  background: #efa3cc;
+}
+.lightlogo,
+.darklogo {
+    width:200px;
+    height: auto;
+    padding:0%;
+    margin: 0%;
+}
+.darklogo{
+  display: none;
+}
+body.darkmode .lightlogo{
+  display: none;
+}
+body.darkmode .darklogo{
+  display: block;
+}
+body.darkmode nav a.active,
+body.darkmode nav a:hover{
+  background-color: black;
+  color: white;
+}
+
+footer{
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+        color: white;
+        border-radius: 2px;
+        background-color:#6a3d3c;
+    }
+    body.darkmode footer{
+        color: black;
+        background-color: #efa3cc;
+    }
+    .fo{
+        flex: 1;
+        margin: 0px 10px;
+        text-align: center;
+    }
+    .darkmode .fo-link{
+      color: #000;
+    }
+    .fo-link{
+        text-decoration: none;
+        color: white;
+        display: block;
+        padding: 10px;
+    }
